@@ -1,0 +1,13 @@
+# Translation of Odoo Server.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. module: e3k_foxtrot_purchase
+#: model_terms:ir.ui.view,arch_db:e3k_foxtrot_purchase.report_purchaseorder_document_foxtrot
+msgid "Expected Arrival"
+msgstr "Arrivée prévue"
