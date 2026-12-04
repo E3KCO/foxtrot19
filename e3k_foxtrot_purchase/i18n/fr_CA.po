@@ -1,13 +1,21 @@
 # Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* e3k_foxtrot_purchase
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 19.0\n"
-"Language: fr_CA\n"
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 21:56+0000\n"
+"PO-Revision-Date: 2026-12-04 21:56+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
 
 #. module: e3k_foxtrot_purchase
 #: model_terms:ir.ui.view,arch_db:e3k_foxtrot_purchase.report_purchaseorder_document_foxtrot
-msgid "Expected Arrival"
-msgstr "Arrivée prévue"
+msgid "<strong>Expected Arrival</strong>"
+msgstr "<strong>Arrivée prévue</strong>"
